@@ -112,6 +112,12 @@ using them to shape the design. External facts are constraints, not user
 preferences; do not ask the user to confirm whether a provider or platform
 supports a capability.
 
+Apply the same evidence standard to technical premises from the user or agent.
+When an unverified premise could materially change the recommendation, reuse
+evidence that could disprove it or run the smallest check that could. If the
+premise remains unresolved, identify the affected decision and defer any
+recommendation that depends on it.
+
 ## Extensibility Gate
 
 Do not equate all forward-looking design with scope creep. Keep an

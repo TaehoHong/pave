@@ -18,8 +18,9 @@ code.
 5. Find the nearest working example in the same codebase and list meaningful
    differences.
 6. State one falsifiable root-cause hypothesis and the evidence supporting it.
-7. Test that hypothesis with the smallest diagnostic action or change. Change
-   one variable at a time.
+7. Test that hypothesis with the smallest diagnostic action or change. When a
+   plausible alternative exists, choose a check that can distinguish the two.
+   Change one variable at a time.
 
 ## Investigation Ledger
 
@@ -37,6 +38,10 @@ Do not turn the ledger into a command transcript. Omit routine reads and failed
 attempts that taught nothing. Never record a hypothesis as the root cause until
 the diagnostic evidence distinguishes it from plausible alternatives.
 
+On resumption, use the existing record to recover the current requirements,
+reproduction, observations, and ruled-out hypotheses. Check the current
+hypothesis against any new observations.
+
 ## Fix
 
 1. Apply the Test Value Gate. Add the smallest regression test only when it
@@ -46,7 +51,9 @@ the diagnostic evidence distinguishes it from plausible alternatives.
 3. Run the narrow reproduction, affected tests, and declared broader
    verification.
 4. If the hypothesis fails, remove or revert the diagnostic change and return
-   to investigation with the new evidence.
+   to investigation with the new evidence. If the symptom recurs without new
+   evidence about the cause, return to investigation before repeating the same
+   fix approach.
 5. After three failed fix hypotheses, stop and reassess the architecture or
    assumptions with the user before another implementation attempt.
 

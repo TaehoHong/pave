@@ -55,7 +55,13 @@ Before completion:
 
 ## Delegated Review
 
-- Give a reviewer the approved scope, exact diff boundary, relevant constraints,
-  and verification evidence.
+- In one brief, give the reviewer the original request, approved scope,
+  relevant constraints, exact diff boundary, and where to find the diff and
+  verification evidence.
+- Have the reviewer use the request and approved scope to identify any
+  plausible failure condition before reading the implementer's rationale or
+  test results. The reviewer then checks that condition against the diff and
+  verification evidence. If they already saw the implementer's conclusions,
+  report it as a regular review.
 - Treat a reviewer report as input, not proof. The main agent inspects the diff
   and reruns verification before making a completion claim.
